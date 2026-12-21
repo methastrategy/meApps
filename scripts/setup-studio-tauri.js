@@ -15,7 +15,7 @@ const studios = [
   { id: 'me3d', name: 'me3D', title: 'me3D Studio — WebGL Polygon Modeling & PBR Spatial Staging Studio', port: 5181 },
   { id: 'meaudio', name: 'meAudio', title: 'meAudio Studio — Multi-Track Digital Audio Workstation & Noise Reducer', port: 5182 },
   { id: 'medeck', name: 'meDeck', title: 'meDeck Studio — High-Impact Interactive Presentation Studio', port: 5183 },
-  { id: 'medesign', name: 'meDesign', title: 'meDesign Studio — UI/UX Prototyping & Curated Design Suite', port: 5184 },
+  { id: 'medesign', name: 'meInter', title: 'meInter Studio — UI/UX Prototyping & Design Systems', port: 5184 },
   { id: 'mefilm', name: 'meFilm', title: 'meFilm Studio — Multi-Track Non-Linear Video Editor & Lossless Slicer', port: 5185 },
   { id: 'melight', name: 'meLight', title: 'meLight Studio — Pro RAW Color Grading & Darkroom Suite', port: 5186 },
   { id: 'memotion', name: 'meMotion', title: 'meMotion Studio — Motion Graphics & Keyframe Animation Studio', port: 5187 },

@@ -981,7 +981,7 @@ export const SHOWCASE_APPS: ShowcaseApp[] = [
       th: 'ช้างเอราวัณ (Erawan Elephant)',
       en: 'Erawan Elephant — 3-Headed Divine Architect Elephant',
     },
-    name: 'meDesign Studio',
+    name: 'meInter Studio',
     category: 'vector',
     categoryLabel: { en: 'Vector & CAD', th: 'เวกเตอร์และ CAD' },
     tagline: {
@@ -1588,8 +1588,10 @@ const APP_ICON_MAP: Record<string, string> = {
   light: 'melight',
   memotion: 'memotion',
   motion: 'memotion',
-  medesign: 'medesign',
-  design: 'medesign',
+  meinter: 'meinter',
+  inter: 'meinter',
+  medesign: 'meinter',
+  design: 'meinter',
   meaudio: 'meaudio',
   audio: 'meaudio',
   medocs: 'medoc',
@@ -5530,9 +5532,9 @@ console.log(initializeStudio(pdfStudio));`,
 
     if (app.id === 'medesign') {
       return `
-        <!-- meDesign Studio (InDesign / Editorial) -->
+        <!-- meInter Studio (UI/UX Prototyping & Design Systems) -->
         <div class="mockup-menubar">
-          <span class="mockup-menu-item"><b>meDesign Studio</b></span>
+          <span class="mockup-menu-item"><b>meInter Studio</b></span>
           <span class="mockup-menu-item">File</span>
           <span class="mockup-menu-item">Layout</span>
           <span class="mockup-menu-item">Type</span>

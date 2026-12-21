@@ -1,6 +1,6 @@
 # 🎨 meApps Design System Specification (v1.0)
 
-> **Design Engine:** ME-DESIGN Engine (`/medesign`)  
+> **Design Engine:** ME-DESIGN Engine (`/meinter`)  
 > **Aesthetic Profile:** Linear / Raycast Precision Utilitarian Cockpit (Direction A)  
 > **Source of Truth:** `@mecraft/ui-tokens` (`packages/ui-tokens/tokens.css`)  
 > **Compliance:** WCAG AAA Contrast (20.8:1), 44px Decoupled Hit-Target, Latin-First Typography
@@ -39,4 +39,4 @@
 - **meSheet Studio:** Tabular computation grid with ribbon bar, `=BAHTTEXT()` formula inspector, and Thai numeral formatting.
 - **meDeck Studio:** High-contrast presentation slide editor with Thai typography and slide numbering.
 - **meDrop Transfer:** Zero-window radial HUD converter ring with instant MIME drag-and-drop auto-routing.
-- **Creative Studios (me3D, meAudio, meDesign, meFilm, meLight, meMotion, meVector):** Specialized single-purpose workstations sharing `@mecraft/studio-shell` window chrome and `@mecraft/ui-tokens`.
+- **Creative Studios (me3D, meAudio, meInter, meFilm, meLight, meMotion, meVector):** Specialized single-purpose workstations sharing `@mecraft/studio-shell` window chrome and `@mecraft/ui-tokens`.

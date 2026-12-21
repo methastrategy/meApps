@@ -177,7 +177,7 @@ export const ALL_STUDIOS: StudioInfo[] = [
   },
   {
     id: 'medesign',
-    name: 'meDesign Studio',
+    name: 'meInter Studio',
     tagline: {
       en: 'UI/UX Prototyping, Design Systems & Layout Grid Suite',
       th: 'ออกแบบ UI/UX Prototyping, ระบบ Design System และจัดวางหน้ากระดาษ',

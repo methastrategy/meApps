@@ -12,7 +12,7 @@ const apps = [
   { id: 'meaudio', name: 'meAudio' },
   { id: 'mecraft-launcher', name: 'meCraft Launcher' },
   { id: 'medeck', name: 'meDeck' },
-  { id: 'medesign', name: 'meDesign' },
+  { id: 'medesign', name: 'meInter' },
   { id: 'medocs', name: 'meDocs' },
   { id: 'medrop', name: 'meDrop' },
   { id: 'mefilm', name: 'meFilm' },

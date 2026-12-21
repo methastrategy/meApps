@@ -1,16 +1,16 @@
 /**
- * @file meDesign (medesign)
- * meDesign Studio — UI/UX Prototyping & Curated Design Suite
- * Part of meCraft Creative & Document Suite
+ * @file meInter (meinter)
+ * meInter Studio — UI/UX Prototyping & Design Systems
+ * Part of meApps Creative & Document Suite
  */
 
 import { StudioShell } from '@mecraft/studio-shell';
 
 export const APP_METADATA = {
   id: 'medesign',
-  name: 'meDesign',
-  title: 'meDesign Studio — UI/UX Prototyping & Curated Design Suite',
-  tagline: 'UI/UX Prototyping & Curated Design Suite',
+  name: 'meInter',
+  title: 'meInter Studio — UI/UX Prototyping & Design Systems',
+  tagline: 'UI/UX Prototyping & Design Systems',
   category: 'VECTOR_DESIGN',
   version: '1.0.0',
   status: 'production',
@@ -26,10 +26,10 @@ export function getAppInfo() {
 export function createStudioShell(target?: HTMLElement | string): StudioShell {
   const shell = new StudioShell({
     appId: 'medesign',
-    appName: 'meDesign',
-    appTag: 'Figma Pro',
+    appName: 'meInter',
+    appTag: 'UI/UX Pro',
     version: '1.0.0',
-    documentTitle: 'meDesign Studio — UI/UX Prototyping & Curated Design Suite',
+    documentTitle: 'meInter Studio — UI/UX Prototyping & Design Systems',
     theme: 'luxury-dark',
     menu: [
     {
@@ -90,7 +90,7 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
       items: [
     {
         "id": "status-msg",
-        "content": "meDesign Studio Ready"
+        "content": "meInter Studio Ready"
     }
 ]
     },
