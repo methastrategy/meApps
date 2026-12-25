@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T11:46:00.256Z",
+  "generatedAt": "2026-12-25T14:59:46.686Z",
   "products": [
     {
       "section": "studio",
@@ -803,7 +803,7 @@
           "type": "web-app",
           "stability": "preview",
           "version": "1.0.0",
-          "url": "https://meapps.vercel.app/memotion/"
+          "url": "https://meanima.vercel.app/"
         }
       ]
     },

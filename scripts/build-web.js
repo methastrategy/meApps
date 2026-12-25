@@ -112,7 +112,7 @@ fs.writeFileSync(
 console.log('[build-web] Assembling meIDE Studio into dist/meide...');
 copyDir(sourceDist('meide'), path.join(distDir, 'meide'));
 
-// Assemble 9 creative & document studios with standalone dist builds
+// Assemble standalone creative & document studios from pinned web artifacts
 const studioApps = [
   'me3d',
   'meaudio',
@@ -120,7 +120,6 @@ const studioApps = [
   'medesign',
   'mefilm',
   'melight',
-  'memotion',
   'mesheet',
   'mevector',
 ];

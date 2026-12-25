@@ -790,7 +790,7 @@
           "type": "web-app",
           "stability": "preview",
           "version": "1.0.0",
-          "url": "https://meapps.vercel.app/memotion/"
+          "url": "https://meanima.vercel.app/"
         }
       ]
     },
