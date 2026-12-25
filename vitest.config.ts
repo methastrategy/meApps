@@ -24,7 +24,7 @@ export default defineConfig({
       'melight/**',
       'mevector/**',
       'mefilm/**',
-      'memotion/**',
+      'meanima/**',
       'meinter/**',
       'meaudio/**',
       'medoc/**',

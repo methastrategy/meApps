@@ -18,7 +18,7 @@ const apps = [
   { id: 'mefilm', name: 'meFilm' },
   { id: 'meide', name: 'meIDE' },
   { id: 'melight', name: 'meLight' },
-  { id: 'memotion', name: 'meMotion' },
+  { id: 'meanima', name: 'meAnima' },
   { id: 'mepdf', name: 'mePDF' },
   { id: 'mephoto', name: 'mePhoto' },
   { id: 'mesheet', name: 'meSheet' },
@@ -49,7 +49,7 @@ for (const app of apps) {
   if (['meaudio'].includes(app.id)) {
     allowedPaths.push({ path: '$AUDIO/**' });
   }
-  if (['mefilm', 'memotion'].includes(app.id)) {
+  if (['mefilm', 'meanima'].includes(app.id)) {
     allowedPaths.push({ path: '$VIDEO/**' });
     allowedPaths.push({ path: '$PICTURE/**' });
   }

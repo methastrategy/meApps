@@ -415,7 +415,7 @@ flowchart TD
 |---|---|---|---|---|
 | meFilm | ซอร์ส | ทดลองฟอร์ก | [FilmCraft](https://github.com/storytold/filmcraft#license-and-credits) · [Kdenlive](https://github.com/KDE/kdenlive) | ตัดคลิปหลายแทร็ก เปิดโปรเจกต์ซ้ำ ส่งไฟล์วิดีโอและเสียงตรงกัน |
 | meAudio (meSound ในเอกสารเดิม) | ซอร์ส | ทดลองฟอร์ก | [SoundCraft](https://github.com/storytold/soundcraft#license-and-credits) · [Audacity](https://github.com/audacity/audacity) | อัด/แก้ WAV หลายแทร็ก ทดสอบ export และปลั๊กอินที่เลือก |
-| meMotion | ซอร์ส | ทดลองฟอร์ก | [EffectCraft](https://github.com/storytold/effectcraft#license-and-credits) · [Natron](https://github.com/NatronGitHub/Natron) | คีย์เฟรม คอมโพสิต และส่งภาพ/วิดีโอแบบ alpha |
+| meAnima | ซอร์ส | ทดลองฟอร์ก | [EffectCraft](https://github.com/storytold/effectcraft#license-and-credits) · [Natron](https://github.com/NatronGitHub/Natron) | คีย์เฟรม คอมโพสิต และส่งภาพ/วิดีโอแบบ alpha |
 | meClip | บลูพริ้นท์ | แชร์ฐาน meFilm ก่อนตัดสินใจแยก | [FilmCraft](https://github.com/storytold/filmcraft) · [OpenShot](https://github.com/OpenShot/openshot-qt) | ตัดคลิปเร็ว ใส่คำบรรยาย ส่งแนวตั้งใน workflow เดียว |
 | meCap | บลูพริ้นท์ / ต้นแบบ | ฟอร์กและพัฒนาต่อจาก OpenScreen | [OpenScreen](https://github.com/getopenscreen/openscreen) · [Screen Studio](https://screen.studio) | บันทึกหน้าจอ GPU 120fps, Auto-Zoom ตามคลิก, Telemetry เมาส์เนียนตา, Whisper ตัดต่อด้วยเสียงพูด, ไม่ติดลายน้ำ |
 | meAni | แค็ตตาล็อกเว็บ | เชื่อมแอปหรือทดลองฟอร์ก | [Synfig](https://github.com/synfig/synfig) · [Glaxnimate](https://github.com/KDE/glaxnimate) | ทดสอบ rig/inverse kinematics และส่ง sprite หรือ Lottie ตามขอบเขตจริง |

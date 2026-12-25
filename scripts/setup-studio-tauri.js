@@ -18,7 +18,7 @@ const studios = [
   { id: 'meinter', name: 'meInter', title: 'meInter Studio — UI/UX Prototyping & Design Systems', port: 5184 },
   { id: 'mefilm', name: 'meFilm', title: 'meFilm Studio — Multi-Track Non-Linear Video Editor & Lossless Slicer', port: 5185 },
   { id: 'melight', name: 'meLight', title: 'meLight Studio — Pro RAW Color Grading & Darkroom Suite', port: 5186 },
-  { id: 'memotion', name: 'meMotion', title: 'meMotion Studio — Motion Graphics & Keyframe Animation Studio', port: 5187 },
+  { id: 'meanima', name: 'meAnima', title: 'meAnima Studio — Motion Graphics & Keyframe Animation Studio', port: 5187 },
   { id: 'mesheet', name: 'meSheet', title: 'meSheet Studio — Reactive Financial Modeling & High-Volume Spreadsheet', port: 5188 },
   { id: 'mevector', name: 'meVector', title: 'meVector Studio — Precision Bézier Vector Illustration & SVG Studio', port: 5189 },
 ];

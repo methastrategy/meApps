@@ -517,8 +517,8 @@ const newShowcaseApps = `export const SHOWCASE_APPS: ShowcaseApp[] = [
     },
   },
   {
-    id: 'memotion',
-    name: 'meMotion Studio',
+    id: 'meanima',
+    name: 'meAnima Studio',
     category: 'video',
     categoryLabel: { en: 'Video & Motion', th: 'วิดีโอและโมชัน' },
     tagline: {

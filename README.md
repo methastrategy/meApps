@@ -134,7 +134,7 @@ flowchart TD
 | `meAudio/` | App source and builds | [`methastrategy/meAudio`](https://github.com/methastrategy/meAudio) | Standalone repository |
 | `meFilm/` | App source and builds | [`methastrategy/meFilm`](https://github.com/methastrategy/meFilm) | Standalone repository |
 | `meLight/` | App source and builds | [`methastrategy/meLight`](https://github.com/methastrategy/meLight) | Standalone repository |
-| `meMotion/` | App source and builds | [`methastrategy/meMotion`](https://github.com/methastrategy/meMotion) | Standalone repository |
+| `meAnima/` | App source and builds | [`methastrategy/meAnima`](https://github.com/methastrategy/meAnima) | Standalone repository |
 | `meInter/` | App source and builds | [`methastrategy/meInter`](https://github.com/methastrategy/meInter) | Standalone repository |
 
 ---
@@ -152,7 +152,7 @@ flowchart TD
 | <img src="public/branding/me3d.png" width="36" /> | **🧊 me3D Studio** | **พระวิศวกรรม (Vishvakarman)**<br>Celestial Architect & Builder of Worlds | Spatial polyhedral mesh modeling, real-time physically-based rendering (PBR), HDRI lighting. | Three.js / WebGPU PBR | **Ready** (`v1.0.0`) |
 | <img src="public/branding/mefilm.png" width="36" /> | **🎬 meFilm Studio** | **นางกินรี (Kinnari Maiden)**<br>Celestial Creature with Golden Wings | Non-linear video timeline, multi-track sequencing, WebCodecs hardware decode, zero-transcode preview. | WebCodecs, WebGL, Canvas | **Ready** (`v1.0.0`) |
 | <img src="public/branding/melight.png" width="36" /> | **✨ meLight Studio** | **นางสุพรรณมัจฉา (Suphannamatcha)**<br>Golden Mermaid with Iridescent Scales | High-bit-depth non-destructive RAW photo grading, 3D LUT grading, HSL curves, parametric exposure. | WebGPU / WebAssembly | **Ready** (`v1.0.0`) |
-| <img src="public/branding/memotion.png" width="36" /> | **⚡ meMotion Studio** | **หนุมาน (Hanuman)**<br>White Monkey God of Agile Motion | 120fps motion design, keyframe easing curves, particle kinetic bursts, Lottie & WebM hardware export. | WebGPU, Compositor Engine | **Ready** (`v1.0.0`) |
+| <img src="public/branding/meanima.png" width="36" /> | **⚡ meAnima Studio** | **หนุมาน (Hanuman)**<br>White Monkey God of Agile Motion | 120fps motion design, keyframe easing curves, particle kinetic bursts, Lottie & WebM hardware export. | WebGPU, Compositor Engine | **Ready** (`v1.0.0`) |
 | <img src="public/branding/meinter.png" width="36" /> | **📐 meInter Studio** | **ช้างเอราวัณ (Erawan Elephant)**<br>3-Headed Divine Architect Elephant | UI/UX prototyping, design systems, typographic baseline grids, master layout artboards. | Rust + wgpu / Taffy WASM | **Active** (`v1.0.0`) |
 | <img src="public/branding/meaudio.png" width="36" /> | **🎵 meAudio Studio** | **พระพิราพ (Phra Phirap)**<br>Master Deity of Dramatic Arts & Sound | 32-bit float audio DAW, waveform inspector, spectral de-noise, multi-track podcast mixing. | Web Audio API, AudioWorklets | **Ready** (`v1.0.0`) |
 | <img src="public/branding/medeck.png" width="36" /> | **📊 meDeck Studio** | **พระพิฆเนศ (Ganesha)**<br>Lord of Intellect, Wisdom & High-Impact Arts | High-impact interactive presentation and keynote slide studio with PDF/WebDeck export. | Canvas 2D, Slide Layout Engine | **Ready** (`v1.0.0`) |

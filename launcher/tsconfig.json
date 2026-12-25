@@ -31,7 +31,7 @@
       "@mecraft/meinter": ["./studios/meinter/src/index.ts"],
       "@mecraft/mefilm": ["./studios/mefilm/src/index.ts"],
       "@mecraft/melight": ["./studios/melight/src/index.ts"],
-      "@mecraft/memotion": ["./studios/memotion/src/index.ts"],
+      "@mecraft/meanima": ["./studios/meanima/src/index.ts"],
       "@mecraft/mesheet": ["./studios/mesheet/src/index.ts"],
       "@mecraft/medocs": ["./studios/medocs/src/index.ts"]
     }

@@ -17,7 +17,7 @@ const remainingStudios = [
   'meinter',
   'mefilm',
   'melight',
-  'memotion',
+  'meanima',
   'mesheet',
   'mevector',
 ];

@@ -730,8 +730,8 @@
       ]
     },
     {
-      "id": "memotion",
-      "name": "meMotion Studio",
+      "id": "meanima",
+      "name": "meAnima Studio",
       "category": "video",
       "categoryLabel": {
         "en": "Video & Motion",
@@ -748,7 +748,7 @@
       "status": "preview",
       "version": "1.0.0",
       "icon": "motion",
-      "image": "/branding/memotion-wide.webp",
+      "image": "/branding/meanima-wide.webp",
       "accentColor": "#a855f7",
       "glowColor": "rgba(168,85,247,0.3)",
       "keywords": [
@@ -790,7 +790,7 @@
           "type": "web-app",
           "stability": "preview",
           "version": "1.0.0",
-          "url": "https://meapps.vercel.app/memotion/"
+          "url": "https://meanima.vercel.app/"
         }
       ]
     },

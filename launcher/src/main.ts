@@ -445,12 +445,12 @@ export const RELEASE_BINARIES: ReleaseBinaryItem[] = [
     },
   },
   {
-    id: 'memotion',
-    name: 'meMotion Studio (Keyframe Animator)',
+    id: 'meanima',
+    name: 'meAnima Studio (Keyframe Animator)',
     category: { en: 'Motion DSP & Keyframe Engine', th: 'โมชันกราฟิกและแอนิเมชันคีย์เฟรม' },
     version: 'v1.0.0-alpha',
     releaseDate: { en: 'Upcoming Release (Q3 2027)', th: 'กำลังพัฒนา (Q3 2027)' },
-    fileName: 'memotion.exe',
+    fileName: 'meanima.exe',
     fileSize: '~32.0 MB (Estimated)',
     status: 'in-dev',
     architecture: 'Windows 11 / 10 (64-bit x64) · Vulkan Video DSP',
@@ -925,12 +925,12 @@ export const SHOWCASE_APPS: ShowcaseApp[] = [
     },
   },
   {
-    id: 'memotion',
+    id: 'meanima',
     guardian: {
       th: 'หนุมาน (Hanuman)',
       en: 'Hanuman — White Monkey God of Agile Motion',
     },
-    name: 'meMotion Studio',
+    name: 'meAnima Studio',
     category: 'video',
     categoryLabel: { en: 'Video & Motion', th: 'วิดีโอและโมชัน' },
     tagline: {
@@ -1586,8 +1586,9 @@ const APP_ICON_MAP: Record<string, string> = {
   film: 'mefilm',
   melight: 'melight',
   light: 'melight',
-  memotion: 'memotion',
-  motion: 'memotion',
+  meanima: 'meanima',
+  anima: 'meanima',
+  motion: 'meanima',
   meinter: 'meinter',
   inter: 'meinter',
   design: 'meinter',
@@ -1740,7 +1741,7 @@ export function getSpecializedStudioForFile(fileName: string): { id: string; nam
       return { id: 'medeck', name: 'meDeck Studio' };
     case 'motion':
     case 'lottie':
-      return { id: 'memotion', name: 'meMotion Studio' };
+      return { id: 'meanima', name: 'meAnima Studio' };
     case 'texture':
     case 'uv':
       return { id: 'metexture', name: 'meTexture Studio' };
@@ -3728,7 +3729,7 @@ console.log(initializeStudio(pdfStudio));`,
     if (apps.length === 0) {
       return `<p role="status" class="ws-view-subtitle">${this.lang === 'th' ? 'ไม่พบโปรแกรม ลองใช้คำค้นหรือหมวดหมู่อื่น' : 'No apps found. Try another search or category.'}</p>`;
     }
-    const bannerApps = new Set(['mepdf', 'mephoto', 'medrop', 'mevector', 'me3d', 'mefilm', 'melight', 'memotion', 'meinter', 'meaudio']);
+    const bannerApps = new Set(['mepdf', 'mephoto', 'medrop', 'mevector', 'me3d', 'mefilm', 'melight', 'meanima', 'meinter', 'meaudio']);
     return `
         ${apps.map(app => {
           const isIndev = app.status !== 'active';
@@ -5482,11 +5483,11 @@ console.log(initializeStudio(pdfStudio));`,
       `;
     }
 
-    if (app.id === 'memotion') {
+    if (app.id === 'meanima') {
       return `
-        <!-- meMotion Studio (Keyframe VFX) -->
+        <!-- meAnima Studio (Keyframe VFX) -->
         <div class="mockup-menubar">
-          <span class="mockup-menu-item"><b>meMotion Studio</b></span>
+          <span class="mockup-menu-item"><b>meAnima Studio</b></span>
           <span class="mockup-menu-item">File</span>
           <span class="mockup-menu-item">Composition</span>
           <span class="mockup-menu-item">Layer</span>

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T14:59:46.686Z",
+  "generatedAt": "2026-12-25T20:40:05.864Z",
   "products": [
     {
       "section": "studio",
@@ -743,8 +743,8 @@
     },
     {
       "section": "studio",
-      "id": "memotion",
-      "name": "meMotion Studio",
+      "id": "meanima",
+      "name": "meAnima Studio",
       "category": "video",
       "categoryLabel": {
         "en": "Video & Motion",
@@ -761,7 +761,7 @@
       "status": "preview",
       "version": "1.0.0",
       "icon": "motion",
-      "image": "/branding/memotion-wide.webp",
+      "image": "/branding/meanima-wide.webp",
       "accentColor": "#a855f7",
       "glowColor": "rgba(168,85,247,0.3)",
       "keywords": [

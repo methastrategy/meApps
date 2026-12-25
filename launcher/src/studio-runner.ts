@@ -15,7 +15,7 @@ import { createStudioShell as createDeckShell, APP_METADATA as DECK_META } from 
 import { createStudioShell as createInterShell, APP_METADATA as INTER_META } from '@mecraft/meinter';
 import { createStudioShell as createFilmShell, APP_METADATA as FILM_META } from '@mecraft/mefilm';
 import { createStudioShell as createLightShell, APP_METADATA as LIGHT_META } from '@mecraft/melight';
-import { createStudioShell as createMotionShell, APP_METADATA as MOTION_META } from '@mecraft/memotion';
+import { createStudioShell as createMotionShell, APP_METADATA as MOTION_META } from '@mecraft/meanima';
 import { createStudioShell as createSheetShell, APP_METADATA as SHEET_META } from '@mecraft/mesheet';
 import { createStudioShell as createDocShell, APP_METADATA as DOC_META } from '@mecraft/medocs';
 
@@ -160,8 +160,8 @@ export const ALL_STUDIOS: StudioInfo[] = [
     },
   },
   {
-    id: 'memotion',
-    name: 'meMotion Studio',
+    id: 'meanima',
+    name: 'meAnima Studio',
     tagline: {
       en: 'Keyframe Motion Graphics, Kinetic Typography & Particle VFX',
       th: 'แอนิเมชันกราฟิกเคลื่อนไหว Keyframe, ตัวอักษร Kinetic และเอฟเฟกต์อนุภาค',
@@ -875,7 +875,7 @@ export function mountStudio(studioId: string, container: HTMLElement, lang: 'en'
     case 'melight':
       shell = createLightShell();
       break;
-    case 'memotion':
+    case 'meanima':
       shell = createMotionShell();
       break;
     case 'mesheet':

@@ -39,4 +39,4 @@
 - **meSheet Studio:** Tabular computation grid with ribbon bar, `=BAHTTEXT()` formula inspector, and Thai numeral formatting.
 - **meDeck Studio:** High-contrast presentation slide editor with Thai typography and slide numbering.
 - **meDrop Transfer:** Zero-window radial HUD converter ring with instant MIME drag-and-drop auto-routing.
-- **Creative Studios (me3D, meAudio, meInter, meFilm, meLight, meMotion, meVector):** Specialized single-purpose workstations sharing `@mecraft/studio-shell` window chrome and `@mecraft/ui-tokens`.
+- **Creative Studios (me3D, meAudio, meInter, meFilm, meLight, meAnima, meVector):** Specialized single-purpose workstations sharing `@mecraft/studio-shell` window chrome and `@mecraft/ui-tokens`.

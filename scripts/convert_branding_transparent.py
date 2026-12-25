@@ -15,7 +15,7 @@ IMAGE_MAPPING = [
     ('Garuda_eagle_logo_emblem_ac376ddc_2K.jpg', 'mevector.png'),
     ('Minimalist_Thai_Kinnari_logo_emblem_95375f95_2K.jpg', 'mefilm.png'),
     ('Golden_mermaid_tail_logo_57ff4c4b_2K.jpg', 'melight.png'),
-    ('Hanuman_warrior_logo_icon_edd1277e_2K.jpg', 'memotion.png'),
+    ('Hanuman_warrior_logo_icon_edd1277e_2K.jpg', 'meanima.png'),
     ('Elephant_logo_emblem_on_white_70450e53_2K.jpg', 'meinter.png'),
     ('Phra_Phirap_mask_logo_emblem_dafae785_2K.jpg', 'meaudio.png'),
     ('Logo_emblem_with_crystal_lotus_242e505b_2K.jpg', 'medoc.png'),

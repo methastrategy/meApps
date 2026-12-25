@@ -17,7 +17,7 @@ export default defineConfig({
       '@mecraft/meinter': fileURLToPath(new URL('./studios/meinter/src/index.ts', import.meta.url)),
       '@mecraft/mefilm': fileURLToPath(new URL('./studios/mefilm/src/index.ts', import.meta.url)),
       '@mecraft/melight': fileURLToPath(new URL('./studios/melight/src/index.ts', import.meta.url)),
-      '@mecraft/memotion': fileURLToPath(new URL('./studios/memotion/src/index.ts', import.meta.url)),
+      '@mecraft/meanima': fileURLToPath(new URL('./studios/meanima/src/index.ts', import.meta.url)),
       '@mecraft/mesheet': fileURLToPath(new URL('./studios/mesheet/src/index.ts', import.meta.url)),
       '@mecraft/medocs': fileURLToPath(new URL('./studios/medocs/src/index.ts', import.meta.url)),
       '@mecraft/ui-tokens/theme-oled.css': fileURLToPath(new URL('./packages/ui-tokens/theme-oled.css', import.meta.url)),

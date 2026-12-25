@@ -1,15 +1,15 @@
 /**
- * @file meMotion (memotion)
- * meMotion Studio — Motion Graphics & Keyframe Animation Studio
+ * @file meAnima (meanima)
+ * meAnima Studio — Motion Graphics & Keyframe Animation Studio
  * Part of meCraft Creative & Document Suite
  */
 
 import { StudioShell } from '@mecraft/studio-shell';
 
 export const APP_METADATA = {
-  id: 'memotion',
-  name: 'meMotion',
-  title: 'meMotion Studio — Motion Graphics & Keyframe Animation Studio',
+  id: 'meanima',
+  name: 'meAnima',
+  title: 'meAnima Studio — Motion Graphics & Keyframe Animation Studio',
   tagline: 'Motion Graphics & Keyframe Animation Studio',
   category: 'VIDEO_MOTION',
   version: '1.0.0',
@@ -25,11 +25,11 @@ export function getAppInfo() {
 
 export function createStudioShell(target?: HTMLElement | string): StudioShell {
   const shell = new StudioShell({
-    appId: 'memotion',
-    appName: 'meMotion',
+    appId: 'meanima',
+    appName: 'meAnima',
     appTag: 'After Effects',
     version: '1.0.0',
-    documentTitle: 'meMotion Studio — Motion Graphics & Keyframe Animation Studio',
+    documentTitle: 'meAnima Studio — Motion Graphics & Keyframe Animation Studio',
     theme: 'navy-black',
     menu: [
     {
@@ -86,7 +86,7 @@ export function createStudioShell(target?: HTMLElement | string): StudioShell {
       items: [
     {
         "id": "status-msg",
-        "content": "meMotion Studio Ready · 60fps"
+        "content": "meAnima Studio Ready · 60fps"
     }
 ]
     },
