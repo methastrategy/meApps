@@ -135,7 +135,7 @@ flowchart TD
 | `meFilm/` | App source and builds | [`methastrategy/meFilm`](https://github.com/methastrategy/meFilm) | Standalone repository |
 | `meLight/` | App source and builds | [`methastrategy/meLight`](https://github.com/methastrategy/meLight) | Standalone repository |
 | `meMotion/` | App source and builds | [`methastrategy/meMotion`](https://github.com/methastrategy/meMotion) | Standalone repository |
-| `meDesign/` | `meInter` source and builds | [`methastrategy/meDesign`](https://github.com/methastrategy/meDesign) | Standalone repository |
+| `meInter/` | App source and builds | [`methastrategy/meInter`](https://github.com/methastrategy/meInter) | Standalone repository |
 
 ---
 

@@ -440,8 +440,8 @@ const newShowcaseApps = `export const SHOWCASE_APPS: ShowcaseApp[] = [
     },
   },
   {
-    id: 'medesign',
-    name: 'meDesign Studio',
+    id: 'meinter',
+    name: 'meInter Studio',
     category: 'vector',
     categoryLabel: { en: 'Vector & CAD', th: 'เวกเตอร์และ CAD' },
     tagline: {

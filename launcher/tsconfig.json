@@ -28,7 +28,7 @@
       "@mecraft/me3d": ["./studios/me3d/src/index.ts"],
       "@mecraft/meaudio": ["./studios/meaudio/src/index.ts"],
       "@mecraft/medeck": ["./studios/medeck/src/index.ts"],
-      "@mecraft/medesign": ["./studios/medesign/src/index.ts"],
+      "@mecraft/meinter": ["./studios/meinter/src/index.ts"],
       "@mecraft/mefilm": ["./studios/mefilm/src/index.ts"],
       "@mecraft/melight": ["./studios/melight/src/index.ts"],
       "@mecraft/memotion": ["./studios/memotion/src/index.ts"],

@@ -14,7 +14,7 @@ const rootDir = path.resolve(__dirname, '..');
 const remainingStudios = [
   'meaudio',
   'medeck',
-  'medesign',
+  'meinter',
   'mefilm',
   'melight',
   'memotion',

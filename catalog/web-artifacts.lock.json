@@ -38,13 +38,13 @@
       "sha256": "52fa9847a47198262be56968a4ce12c9a03b4b9508ff455f0b237bdc42ab4efa"
     },
     {
-      "id": "medesign",
-      "repo": "methastrategy/meDesign",
-      "tag": "web-v1.0.2-meapps.1",
-      "commit": "fc1f7f14fd5eb0ebf27f8efe33492648d8e2575d",
-      "asset": "mecraft-medesign-web.zip",
-      "size": 34025,
-      "sha256": "2f3b4d951499122ff350454d4f322fce2876e37674c5b6d4ea1a215c9bf4be85"
+      "id": "meinter",
+      "repo": "methastrategy/meInter",
+      "tag": "web-v1.1.0-meapps.1",
+      "commit": "eeac67a707c2aa2401a385429ca7f6ce5b18a148",
+      "asset": "mecraft-meinter-web.zip",
+      "size": 1427470,
+      "sha256": "5097d42e6f9fb3215ae8bbb5a76e1baafb041cb08547b316f55aa0b86bb0dd9a"
     },
     {
       "id": "medocs",

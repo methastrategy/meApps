@@ -117,7 +117,7 @@ const studioApps = [
   'me3d',
   'meaudio',
   'medeck',
-  'medesign',
+  'meinter',
   'mefilm',
   'melight',
   'mesheet',

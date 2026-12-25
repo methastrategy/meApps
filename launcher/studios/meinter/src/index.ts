@@ -7,7 +7,7 @@
 import { StudioShell } from '@mecraft/studio-shell';
 
 export const APP_METADATA = {
-  id: 'medesign',
+  id: 'meinter',
   name: 'meInter',
   title: 'meInter Studio — UI/UX Prototyping & Design Systems',
   tagline: 'UI/UX Prototyping & Design Systems',
@@ -25,7 +25,7 @@ export function getAppInfo() {
 
 export function createStudioShell(target?: HTMLElement | string): StudioShell {
   const shell = new StudioShell({
-    appId: 'medesign',
+    appId: 'meinter',
     appName: 'meInter',
     appTag: 'UI/UX Pro',
     version: '1.0.0',

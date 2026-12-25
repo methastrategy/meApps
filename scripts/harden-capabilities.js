@@ -12,7 +12,7 @@ const apps = [
   { id: 'meaudio', name: 'meAudio' },
   { id: 'mecraft-launcher', name: 'meCraft Launcher' },
   { id: 'medeck', name: 'meDeck' },
-  { id: 'medesign', name: 'meInter' },
+  { id: 'meinter', name: 'meInter' },
   { id: 'medocs', name: 'meDocs' },
   { id: 'medrop', name: 'meDrop' },
   { id: 'mefilm', name: 'meFilm' },
@@ -43,7 +43,7 @@ for (const app of apps) {
     { path: '$TEMP/**' },
   ];
 
-  if (['mephoto', 'medesign', 'mevector'].includes(app.id)) {
+  if (['mephoto', 'meinter', 'mevector'].includes(app.id)) {
     allowedPaths.push({ path: '$PICTURE/**' });
   }
   if (['meaudio'].includes(app.id)) {

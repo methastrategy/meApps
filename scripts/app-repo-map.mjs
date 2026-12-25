@@ -15,5 +15,5 @@ export const APP_REPO_MAP = [
   { appDir: 'apps/meaudio', repo: 'methastrategy/meAudio', localHubFolder: 'meAudio' },
   { appDir: 'apps/mefilm', repo: 'methastrategy/meFilm', localHubFolder: 'meFilm' },
   { appDir: 'apps/melight', repo: 'methastrategy/meLight', localHubFolder: 'meLight' },
-  { appDir: 'apps/medesign', repo: 'methastrategy/meDesign', localHubFolder: 'meDesign' },
+  { appDir: 'apps/meinter', repo: 'methastrategy/meInter', localHubFolder: 'meInter', note: 'Renamed from meDesign to meInter' },
 ];

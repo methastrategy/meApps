@@ -12,7 +12,7 @@ import { createStudioShell as createVectorShell, APP_METADATA as VECTOR_META } f
 import { createStudioShell as create3dShell, APP_METADATA as THREE_D_META } from '@mecraft/me3d';
 import { createStudioShell as createAudioShell, APP_METADATA as AUDIO_META } from '@mecraft/meaudio';
 import { createStudioShell as createDeckShell, APP_METADATA as DECK_META } from '@mecraft/medeck';
-import { createStudioShell as createDesignShell, APP_METADATA as DESIGN_META } from '@mecraft/medesign';
+import { createStudioShell as createInterShell, APP_METADATA as INTER_META } from '@mecraft/meinter';
 import { createStudioShell as createFilmShell, APP_METADATA as FILM_META } from '@mecraft/mefilm';
 import { createStudioShell as createLightShell, APP_METADATA as LIGHT_META } from '@mecraft/melight';
 import { createStudioShell as createMotionShell, APP_METADATA as MOTION_META } from '@mecraft/memotion';
@@ -176,7 +176,7 @@ export const ALL_STUDIOS: StudioInfo[] = [
     },
   },
   {
-    id: 'medesign',
+    id: 'meinter',
     name: 'meInter Studio',
     tagline: {
       en: 'UI/UX Prototyping, Design Systems & Layout Grid Suite',
@@ -184,8 +184,8 @@ export const ALL_STUDIOS: StudioInfo[] = [
     },
     icon: '📐',
     category: 'Vector & Design',
-    accentColor: '#8b5cf6',
-    version: 'v1.0.0',
+    accentColor: '#a3e635',
+    version: 'v1.1.0',
     guardian: {
       th: 'ช้างเอราวัณ (Erawan Elephant)',
       en: 'Erawan Elephant — 3-Headed Divine Architect Elephant',
@@ -866,8 +866,8 @@ export function mountStudio(studioId: string, container: HTMLElement, lang: 'en'
     case 'medeck':
       shell = createDeckShell();
       break;
-    case 'medesign':
-      shell = createDesignShell();
+    case 'meinter':
+      shell = createInterShell();
       break;
     case 'mefilm':
       shell = createFilmShell();

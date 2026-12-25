@@ -14,7 +14,7 @@ export default defineConfig({
       '@mecraft/me3d': fileURLToPath(new URL('./studios/me3d/src/index.ts', import.meta.url)),
       '@mecraft/meaudio': fileURLToPath(new URL('./studios/meaudio/src/index.ts', import.meta.url)),
       '@mecraft/medeck': fileURLToPath(new URL('./studios/medeck/src/index.ts', import.meta.url)),
-      '@mecraft/medesign': fileURLToPath(new URL('./studios/medesign/src/index.ts', import.meta.url)),
+      '@mecraft/meinter': fileURLToPath(new URL('./studios/meinter/src/index.ts', import.meta.url)),
       '@mecraft/mefilm': fileURLToPath(new URL('./studios/mefilm/src/index.ts', import.meta.url)),
       '@mecraft/melight': fileURLToPath(new URL('./studios/melight/src/index.ts', import.meta.url)),
       '@mecraft/memotion': fileURLToPath(new URL('./studios/memotion/src/index.ts', import.meta.url)),

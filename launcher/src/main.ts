@@ -976,53 +976,53 @@ export const SHOWCASE_APPS: ShowcaseApp[] = [
     },
   },
   {
-    id: 'medesign',
+    id: 'meinter',
     guardian: {
       th: 'ช้างเอราวัณ (Erawan Elephant)',
       en: 'Erawan Elephant — 3-Headed Divine Architect Elephant',
     },
     name: 'meInter Studio',
     category: 'vector',
-    categoryLabel: { en: 'Vector & CAD', th: 'เวกเตอร์และ CAD' },
+    categoryLabel: { en: 'Vector & UI/UX', th: 'เวกเตอร์และ UI/UX' },
     tagline: {
-      en: 'Desktop Publishing, Editorial Layout & Print Pre-flight',
-      th: 'ออกแบบ UI/UX Prototyping, ระบบ Design System และจัดวางหน้ากระดาษสิ่งพิมพ์',
+      en: 'UI/UX Prototyping, Design Systems & Code Export',
+      th: 'ออกแบบ UI/UX Prototyping, ระบบ Design System และส่งออกโค้ดในเครื่อง',
     },
     description: {
-      en: 'Grid-based page layout for magazines, multi-page posters, brochures, and CMYK print PDF export.',
-      th: 'จัดวางหน้าบนกริดสำหรับนิตยสาร, โปสเตอร์หลายหน้า, โบรชัวร์ และส่งออก PDF สี CMYK',
+      en: 'Frameless Rust/WASM prototyping studio with Multi-Page flows, Component Master/Instance, Auto-Layout, Image layers, and SVG/PNG/HTML/Tailwind export.',
+      th: 'สตูดิโอออกแบบ UI/UX บน Rust/WASM รองรับหลายหน้า (Multi-Page), Component Master/Instance, Auto-Layout, รูปภาพ และส่งออก SVG/PNG/HTML/Tailwind',
     },
     status: 'active',
-    version: 'v1.0.0',
+    version: 'v1.1.0',
     suiteDownloadUrl: SUITE_DOWNLOAD_URL,
-    artcraftEquivalent: 'storytold/designcraft',
-    industryCounterpart: { en: 'Adobe InDesign Alternative', th: 'ทางเลือกแทน Adobe InDesign' },
-    accentColor: '#f97316',
-    glowColor: 'rgba(249,115,22,0.3)',
+    artcraftEquivalent: 'penpot/penpot',
+    industryCounterpart: { en: 'Figma / Penpot Alternative', th: 'ทางเลือกแทน Figma / Penpot' },
+    accentColor: '#a3e635',
+    glowColor: 'rgba(163,230,53,0.28)',
     icon: 'design',
-    keywords: ['layout', 'indesign', 'publish', 'magazine', 'print', 'cmyk', 'brochure', 'grid'],
-    enginePill: { en: 'Modular Grid · CMYK Print Pre-Flight', th: 'โมดูลาร์กริด · ตรวจสอบงานพิมพ์ CMYK' },
-    supportedFormats: ['INDD', 'IDML', 'PDF/X', 'EPS', 'SVG'],
+    keywords: ['meinter', 'ui', 'ux', 'prototype', 'figma', 'penpot', 'design-system', 'tokens', 'auto-layout', 'components'],
+    enginePill: { en: 'Rust/WASM · WebGPU · Auto-Layout', th: 'Rust/WASM · WebGPU · Auto-Layout' },
+    supportedFormats: ['.MEINTER', 'SVG', 'PNG', 'HTML', 'TAILWIND'],
     shortcuts: [
-      { key: 'T', action: { en: 'Type / Text Frame Tool', th: 'เครื่องมือสร้างกรอบข้อความ' } },
-      { key: 'W', action: { en: 'Toggle Print Preview Mode', th: 'สลับโหมดพรีวิวงานพิมพ์' } },
-      { key: 'Ctrl + D', action: { en: 'Place Image / Asset', th: 'วางภาพและกราฟิก' } },
-      { key: 'Ctrl + B', action: { en: 'Text Frame Options', th: 'ตั้งค่าคอลัมน์ข้อความ' } },
+      { key: 'Ctrl + K', action: { en: 'Command Palette', th: 'เปิดกล่องคำสั่ง' } },
+      { key: 'Shift + 1', action: { en: 'Zoom to Fit Page', th: 'ซูมให้พอดีหน้า' } },
+      { key: 'F / R / O / T / I', action: { en: 'Frame, Rect, Ellipse, Text, Image', th: 'สร้างเฟรม, กล่อง, วงกลม, ข้อความ, รูปภาพ' } },
+      { key: 'A', action: { en: 'Toggle Auto-Layout', th: 'เปิด/ปิด Auto-Layout' } },
     ],
     specs: {
       en: [
-        '12-Column Modular Editorial Grid Engine',
-        'CMYK FOGRA39 & Swatch Color Profiles',
-        'Master Pages & Linked Flow Text Frames',
-        'Print Bleed, Margins & Slug Management',
-        'Standards-Compliant PDF/X-1a Publishing',
+        'Multi-Page Canvas (schema v1.1 with v1.0 auto-upgrade)',
+        'Component Master / Instance Sync & Overrides',
+        'Flexbox Auto-Layout & Live Design Tokens',
+        'Embedded Image Layers with Safe Asset Validation',
+        'SVG, PNG (1x–3x), HTML+CSS & Tailwind Export',
       ],
       th: [
-        'จัดเลย์เอาต์สิ่งพิมพ์บน Modular Grid 12 คอลัมน์',
-        'โปรไฟล์สีมาตรฐานงานพิมพ์ CMYK FOGRA39',
-        'ระบบ Master Pages และเฟรมข้อความเชื่อมต่อกัน',
-        'คุมระยะตัดตก Bleed และขอบกระดาษพิมพ์',
-        'ส่งออกไฟล์งานพิมพ์มาตรฐานสากล PDF/X-1a',
+        'แคนวาสหลายหน้า (Multi-Page v1.1 อัปเกรดจาก v1.0 อัตโนมัติ)',
+        'ระบบ Component Master/Instance ซิงก์สดพร้อม Override',
+        'Auto-Layout แบบ Flexbox และ Design Tokens สด',
+        'เลเยอร์รูปภาพพร้อมตัวตรวจ URL ปลอดภัย',
+        'ส่งออก SVG, PNG (1x–3x), HTML+CSS และ Tailwind',
       ],
     },
   },
@@ -1590,7 +1590,6 @@ const APP_ICON_MAP: Record<string, string> = {
   motion: 'memotion',
   meinter: 'meinter',
   inter: 'meinter',
-  medesign: 'meinter',
   design: 'meinter',
   meaudio: 'meaudio',
   audio: 'meaudio',
@@ -3729,7 +3728,7 @@ console.log(initializeStudio(pdfStudio));`,
     if (apps.length === 0) {
       return `<p role="status" class="ws-view-subtitle">${this.lang === 'th' ? 'ไม่พบโปรแกรม ลองใช้คำค้นหรือหมวดหมู่อื่น' : 'No apps found. Try another search or category.'}</p>`;
     }
-    const bannerApps = new Set(['mepdf', 'mephoto', 'medrop', 'mevector', 'me3d', 'mefilm', 'melight', 'memotion', 'medesign', 'meaudio']);
+    const bannerApps = new Set(['mepdf', 'mephoto', 'medrop', 'mevector', 'me3d', 'mefilm', 'melight', 'memotion', 'meinter', 'meaudio']);
     return `
         ${apps.map(app => {
           const isIndev = app.status !== 'active';
@@ -5530,45 +5529,47 @@ console.log(initializeStudio(pdfStudio));`,
       `;
     }
 
-    if (app.id === 'medesign') {
+    if (app.id === 'meinter') {
       return `
         <!-- meInter Studio (UI/UX Prototyping & Design Systems) -->
         <div class="mockup-menubar">
           <span class="mockup-menu-item"><b>meInter Studio</b></span>
           <span class="mockup-menu-item">File</span>
-          <span class="mockup-menu-item">Layout</span>
-          <span class="mockup-menu-item">Type</span>
-          <span class="mockup-menu-item">Object</span>
-          <span class="mockup-menu-item">Pre-Flight</span>
+          <span class="mockup-menu-item">Edit</span>
+          <span class="mockup-menu-item">View</span>
+          <span class="mockup-menu-item">Tokens</span>
+          <span class="mockup-menu-item">Export</span>
         </div>
         <div class="mockup-ribbon">
           <div class="mockup-ribbon-left">
-            <span class="mockup-tool-chip active">📐 12-Column Grid</span>
-            <span class="mockup-tool-chip">CMYK FOGRA39</span>
-            <span class="mockup-tool-chip">Bleed: 3mm</span>
+            <span class="mockup-tool-chip active">Select V</span>
+            <span class="mockup-tool-chip">Frame F</span>
+            <span class="mockup-tool-chip">Auto-Layout A</span>
+            <span class="mockup-tool-chip">Ctrl+K Commands</span>
           </div>
           <div class="mockup-ribbon-right">
-            <span class="mockup-tool-chip" style="background: #ea580c; color: #fff;">⬇ Export PDF/X-1a</span>
+            <span class="mockup-tool-chip" style="background: #e4e4e7; color: #0b0c0e;">Export SVG / Tailwind</span>
           </div>
         </div>
-        <div class="mockup-cockpit-layout" style="grid-template-columns: 1fr 260px;">
-          <div class="mockup-center-stage" style="background: #030712; padding: 18px; display: flex; gap: 14px; justify-content: center;">
-            <div style="width: 45%; height: 90%; background: #ffffff; color: #0f172a; padding: 16px; border-radius: 4px; box-shadow: 0 8px 24px rgba(0,0,0,0.6); display: flex; flex-direction: column; gap: 8px;">
-              <div style="font-size: 16px; font-weight: 800; border-bottom: 2px solid #0f172a; padding-bottom: 4px;">ARCHITECTURAL MONOGRAPH</div>
-              <div style="height: 60px; background: #e2e8f0; border-radius: 2px;"></div>
-              <div style="font-size: 10px; line-height: 1.5; color: #475569;">Column 01: Modular typography grid ensures consistent vertical rhythm across double-page editorial spreads.</div>
-            </div>
-            <div style="width: 45%; height: 90%; background: #ffffff; color: #0f172a; padding: 16px; border-radius: 4px; box-shadow: 0 8px 24px rgba(0,0,0,0.6); display: flex; flex-direction: column; gap: 8px;">
-              <div style="font-size: 16px; font-weight: 800; border-bottom: 2px solid #0f172a; padding-bottom: 4px;">GLOBAL PERSPECTIVE</div>
-              <div style="font-size: 10px; line-height: 1.5; color: #475569;">Column 02: CMYK color separation verified. 300 DPI high-resolution vector assets embedded natively.</div>
-              <div style="margin-top: auto; font-size: 9px; font-weight: 600; text-align: right;">Page 24</div>
+        <div class="mockup-cockpit-layout" style="grid-template-columns: 1fr 240px;">
+          <div class="mockup-center-stage" style="background: #0b0c0e; padding: 20px; display: flex; align-items: center; justify-content: center;">
+            <div style="width: 82%; background: #16171b; border: 1px solid #383a42; color: #e4e4e7; padding: 20px; border-radius: 12px; display: flex; flex-direction: column; gap: 12px;">
+              <div style="font-size: 10px; font-weight: 700; color: #a3e635; letter-spacing: 0.06em;">MEINTER DESIGN TOKENS v1.1</div>
+              <div style="font-size: 20px; font-weight: 700;">Chalk Monochrome + Lime</div>
+              <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px;">
+                <div style="height: 36px; border-radius: 6px; background: #1e2026; border: 1px solid #383a42;"></div>
+                <div style="height: 36px; border-radius: 6px; background: #383a42;"></div>
+                <div style="height: 36px; border-radius: 6px; background: #e4e4e7;"></div>
+                <div style="height: 36px; border-radius: 6px; background: #a3e635;"></div>
+              </div>
+              <div style="font-size: 11px; color: #a1a1aa;">ตัวอักษรคมชัด สัดส่วนสมดุลทั้งไทยและอังกฤษ · IBM Plex Sans Thai</div>
             </div>
           </div>
           <div class="mockup-right-pane">
-            <div class="mockup-pane-heading">✅ Pre-Flight Verification</div>
-            <div class="mockup-tool-card"><div class="mockup-tool-title">Resolution Audit</div><div class="mockup-tool-desc">300 DPI Minimum: PASSED ✅</div></div>
-            <div class="mockup-tool-card"><div class="mockup-tool-title">Color Profile</div><div class="mockup-tool-desc">ISO Coated v2 (ECI): CMYK ✅</div></div>
-            <div class="mockup-tool-card"><div class="mockup-tool-title">Overset Text</div><div class="mockup-tool-desc">0 Overflow Frames Detected ✅</div></div>
+            <div class="mockup-pane-heading">Inspector · Tokens</div>
+            <div class="mockup-tool-card"><div class="mockup-tool-title">Multi-Page v1.1</div><div class="mockup-tool-desc">Page 1 · v1.0 auto-upgrade</div></div>
+            <div class="mockup-tool-card"><div class="mockup-tool-title">Components</div><div class="mockup-tool-desc">Master sync + overrides</div></div>
+            <div class="mockup-tool-card"><div class="mockup-tool-title">Export Pipeline</div><div class="mockup-tool-desc">SVG · PNG · HTML · Tailwind</div></div>
           </div>
         </div>
       `;

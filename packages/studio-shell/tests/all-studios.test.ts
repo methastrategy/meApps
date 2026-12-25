@@ -6,7 +6,7 @@ import { APP_METADATA as vectorMeta, createStudioShell as createVectorShell } fr
 import { APP_METADATA as lightMeta, createStudioShell as createLightShell } from '../../../.cache/standalone-test-apps/melight/src/index.js';
 import { APP_METADATA as filmMeta, createStudioShell as createFilmShell } from '../../../.cache/standalone-test-apps/mefilm/src/index.js';
 import { APP_METADATA as docMeta, createStudioShell as createDocShell } from '../../../.cache/standalone-test-apps/medocs/src/index.js';
-import { APP_METADATA as designMeta, createStudioShell as createDesignShell } from '../../../.cache/standalone-test-apps/medesign/src/index.js';
+import { APP_METADATA as interMeta, createStudioShell as createInterShell } from '../../../.cache/standalone-test-apps/meinter/src/index.js';
 import { APP_METADATA as audioMeta, createStudioShell as createAudioShell } from '../../../.cache/standalone-test-apps/meaudio/src/index.js';
 import { APP_METADATA as d3Meta, createStudioShell as create3dShell } from '../../../.cache/standalone-test-apps/me3d/src/index.js';
 import { APP_METADATA as sheetMeta, createStudioShell as createSheetShell } from '../../../.cache/standalone-test-apps/mesheet/src/index.js';
@@ -32,7 +32,7 @@ describe('meCraft Creative Suite — 10 Scaffolded Studios Integration', () => {
     { meta: lightMeta, factory: createLightShell, expectedId: 'melight', expectedCategory: 'PHOTO_COLOR' },
     { meta: filmMeta, factory: createFilmShell, expectedId: 'mefilm', expectedCategory: 'VIDEO_MOTION' },
     { meta: docMeta, factory: createDocShell, expectedId: 'medocs', expectedCategory: 'DOCUMENT' },
-    { meta: designMeta, factory: createDesignShell, expectedId: 'medesign', expectedCategory: 'VECTOR_DESIGN' },
+    { meta: interMeta, factory: createInterShell, expectedId: 'meinter', expectedCategory: 'VECTOR_DESIGN' },
     { meta: audioMeta, factory: createAudioShell, expectedId: 'meaudio', expectedCategory: 'AUDIO_3D' },
     { meta: d3Meta, factory: create3dShell, expectedId: 'me3d', expectedCategory: 'AUDIO_3D' },
     { meta: sheetMeta, factory: createSheetShell, expectedId: 'mesheet', expectedCategory: 'DOCUMENT' },

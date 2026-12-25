@@ -18,8 +18,6 @@
     { "source": "/me3d", "destination": "/me3d/", "permanent": true },
     { "source": "/meaudio", "destination": "/meaudio/", "permanent": true },
     { "source": "/medeck", "destination": "/medeck/", "permanent": true },
-    { "source": "/medesign", "destination": "/meinter/", "permanent": true },
-    { "source": "/medesign/(.*)", "destination": "/meinter/", "permanent": true },
     { "source": "/meinter", "destination": "/meinter/", "permanent": true },
     { "source": "/mefilm", "destination": "/mefilm/", "permanent": true },
     { "source": "/melight", "destination": "/melight/", "permanent": true },
