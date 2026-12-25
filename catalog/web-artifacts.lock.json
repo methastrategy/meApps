@@ -94,11 +94,11 @@
     {
       "id": "memotion",
       "repo": "methastrategy/meMotion",
-      "tag": "web-v1.0.2-meapps.1",
-      "commit": "69f9a28055f653923e42ac6c68b389a0f3473922",
+      "tag": "web-v2.0.0-meapps.1",
+      "commit": "59f3fc524372f386df3a5f62a46d45fc2fc6a3ac",
       "asset": "mecraft-memotion-web.zip",
-      "size": 36288,
-      "sha256": "77642bf49aea678a1831cd8d90f0cfaca0d8b05f9ffcade589015e5ecafa2fe3"
+      "size": 188583,
+      "sha256": "9b5e66e17bbf6041c4f9a265bab9000e77af270928654d8ad842c893680bafd3"
     },
     {
       "id": "mepdf",
