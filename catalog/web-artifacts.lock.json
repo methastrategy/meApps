@@ -40,11 +40,11 @@
     {
       "id": "meinter",
       "repo": "methastrategy/meInter",
-      "tag": "web-v1.1.0-meapps.1",
-      "commit": "eeac67a707c2aa2401a385429ca7f6ce5b18a148",
+      "tag": "web-v2.4.1",
+      "commit": "a546d2a2cae30b5533e47b9a0927db25fc760a1a",
       "asset": "mecraft-meinter-web.zip",
-      "size": 1427470,
-      "sha256": "5097d42e6f9fb3215ae8bbb5a76e1baafb041cb08547b316f55aa0b86bb0dd9a"
+      "size": 685579,
+      "sha256": "322af7dd73fceccdc822d33aee2616803dc4e84ec08e6e0010a55b551dab334f"
     },
     {
       "id": "medocs",

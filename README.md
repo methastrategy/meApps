@@ -1,198 +1,178 @@
 <p align="center">
-  <img src="assets/branding/github-social-preview.png" alt="meApps Master Suite — Autonomous Creative & Document Workstation" width="100%" style="border-radius: 12px; box-shadow: 0 16px 36px rgba(0,0,0,0.6);" />
+  <img src="assets/branding/github-social-preview.png" alt="meApps — Local-First Creative, Document & Developer Suite" width="100%" />
 </p>
 
-# 🚀 meApps — The Private-First Suite Hub & 18 Creative Studios for Windows
-
-> **Executive Suite Hub & App Store + Standalone meIDE Studio (AI IDE) + 18 Creative Studios.**  
-> Built with **Tauri v2 (Rust), Vite, TypeScript, Web Workers, Canvas API, and WebAssembly**.
-
-[![Official Web Portal](https://img.shields.io/badge/Web%20Portal-meapps.vercel.app-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://meapps.vercel.app)
-[![CI/CD](https://github.com/methastrategy/meApps/actions/workflows/pull-request.yml/badge.svg)](https://github.com/methastrategy/meApps/actions/workflows/pull-request.yml)
-[![GitHub Release](https://img.shields.io/badge/Release-v1.0.0-emerald?style=for-the-badge&logo=github)](https://github.com/methastrategy/meApps/releases)
-[![GitHub Stars](https://img.shields.io/github/stars/methastrategy/meApps?style=for-the-badge&logo=github)](https://github.com/methastrategy/meApps/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/methastrategy/meApps?style=for-the-badge&logo=github)](https://github.com/methastrategy/meApps/network)
-[![Tauri v2](https://img.shields.io/badge/Desktop-Tauri%20v2%20(Rust)-ea580c?style=for-the-badge&logo=tauri)](https://tauri.app/)
-[![Client-Side Privacy](https://img.shields.io/badge/Privacy-100%25%20On--Device-blue?style=for-the-badge&logo=shield)](SECURITY.md)
-[![Tests Passing](https://img.shields.io/badge/Tests-502%2B%20Passing-brightgreen?style=for-the-badge&logo=vitest)](https://vitest.dev/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
-
----
-
-### 🌐 Quick Access
-- 🏰 **Official meApps Suite Hub (App Store & Downloader):** [https://meapps.vercel.app](https://meapps.vercel.app)
-   The portal assembles web releases from the standalone Launcher and Studio repositories.
-- 💻 **meIDE AI IDE Studio (Standalone Web IDE):** [https://meapps.vercel.app/meide/](https://meapps.vercel.app/meide/)
-- 📄 **mePDF Web Studio:** [https://meapps.vercel.app/mepdf/](https://meapps.vercel.app/mepdf/)
-- 🪄 **mePhoto Web Studio:** [https://meapps.vercel.app/mephoto/](https://meapps.vercel.app/mephoto/)
-- 🍩 **meDrop Radial Converter (Zero-Window HUD):** [https://meapps.vercel.app/medrop/](https://meapps.vercel.app/medrop/)
-- 📝 **[meDocs Office Studio](https://meapps.vercel.app/medocs/)** (Standalone Repo: [`methastrategy/meDocs`](https://github.com/methastrategy/meDocs)) — Sarabun & Thai Gov Templates
-- 📊 **meSheet Studio (=BAHTTEXT & Formulas):** [https://meapps.vercel.app/mesheet/](https://meapps.vercel.app/mesheet/)
-- 📽️ **meDeck Studio (Thai Typography Slides):** [https://meapps.vercel.app/medeck/](https://meapps.vercel.app/medeck/)
-- 💾 **meApps สำหรับ Windows:** [หน้า Downloads](https://meapps.vercel.app/downloads/) แสดงปุ่ม `mecraft.exe` สำหรับตัวโปรแกรม Windows ไฟล์เดียว เมื่อมีรุ่นที่เผยแพร่จริง โปรแกรมย่อยที่พร้อมใช้งานจัดการผ่าน Library ใน meApps
+<div align="center">
+  <h1>meApps</h1>
+  <p><strong>Local-first creative, document, and developer applications for web and Windows.</strong></p>
+  <p>ชุดโปรแกรมสร้างสรรค์ เอกสาร และเครื่องมือพัฒนาที่ประมวลผลในเครื่อง 100% — ไม่ส่งไฟล์ขึ้นคลาวด์ ฟรี และโอเพนซอร์ส</p>
+  <p>
+    <a href="https://meapps.vercel.app"><img src="https://img.shields.io/badge/portal-meapps.vercel.app-6366f1?style=flat-square&labelColor=111215" alt="Web Portal" /></a>
+    <a href="https://github.com/methastrategy/meApps/actions/workflows/pull-request.yml"><img src="https://github.com/methastrategy/meApps/actions/workflows/pull-request.yml/badge.svg" alt="CI" /></a>
+    <a href="https://github.com/methastrategy/meApps/releases"><img src="https://img.shields.io/badge/portal_pkg-v1.0.3-a3e635?style=flat-square&labelColor=111215" alt="Portal v1.0.3" /></a>
+    <a href="https://tauri.app/"><img src="https://img.shields.io/badge/desktop-Tauri_v2-ea580c?style=flat-square&labelColor=111215" alt="Tauri v2" /></a>
+    <a href="SECURITY.md"><img src="https://img.shields.io/badge/privacy-100%25_local-10b981?style=flat-square&labelColor=111215" alt="100% Local" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-a1a1aa?style=flat-square&labelColor=111215" alt="MIT License" /></a>
+  </p>
+  <p>
+    <a href="https://meapps.vercel.app"><strong>Open Web Portal</strong></a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://meapps.vercel.app/downloads/">Downloads</a>
+    &nbsp;&middot;&nbsp;
+    <a href="#application-suite">Application Suite</a>
+    &nbsp;&middot;&nbsp;
+    <a href="#documentation">Docs</a>
+    &nbsp;&middot;&nbsp;
+    <a href="CHANGELOG.md">Changelog</a>
+  </p>
+</div>
 
 ---
 
-## ⚡ Keyboard Shortcuts & Quick Navigation
+## Overview
 
-| Action | Shortcut | Description |
-| :--- | :--- | :--- |
-| **Direct File Save** | `Ctrl + S` | Direct disk write via File System API & dirty state `●` clearing |
-| **Open Folder** | `Ctrl + K Ctrl + O` | Opens real local directory into Explorer pane |
-| **Open File** | `Ctrl + O` | Open local file into editor |
-| **New File** | `Ctrl + N` | Create new file in workspace |
-| **Toggle Split Preview** | Click 📖 Preview | Real-time KaTeX math & GitHub-flavored Markdown preview |
-| **Toggle AI Copilot** | Click ✨ AI Copilot | 100% In-Device RAM Copilot dock |
-| **Toggle Terminal** | Click 💻 Terminal | Integrated terminal and command runner |
-| **Switch to Studios** | Click 📦 Studios | Access all 18 Thai Mythology Guardian Studios |
+**meApps** is the central portal, catalog, and Windows launcher for a suite of private-by-design applications. Every tool runs **100% locally** inside your browser sandbox or native Tauri v2 desktop shell — no accounts required for core workflows, no cloud uploads, no subscriptions, and zero telemetry.
+
+This repository hosts the web portal (`meapps.vercel.app`), the central app catalog (`catalog/`), shared packages (`packages/`), and the Windows Launcher (`launcher/`). Individual studios live in dedicated standalone repositories and publish versioned web and desktop releases assembled by `scripts/build-web.js`.
 
 ---
 
-## 📚 Documentation Index
-- 🏗️ **[meApps Blueprint](docs/meApps-architecture.md)** — Architecture, website structure, release plan, and studio register
-- 🎨 **[Design System Specification](docs/DESIGN_SYSTEM.md)** — Neue Klasse Luxury Dark Studio, OKLCH Tokens, Thai-Latin Typography
-- 🤝 **[Contributing Guidelines](CONTRIBUTING.md)** — Local Setup, Quality Gates, and Branch Conventions
-- 📝 **[Changelog](CHANGELOG.md)** — Semantic Versioning Release Notes
-- 🔒 **[Privacy Policy](https://meapps.vercel.app/privacy/)** · **[Report a security vulnerability](SECURITY.md)**
-- 📄 **[License (MIT)](LICENSE)** — Open Source License
+## Quick Access
+
+| App | Web App | Desktop / Source | Status |
+| :--- | :--- | :--- | :--- |
+| **meApps Portal & Launcher** | [meapps.vercel.app](https://meapps.vercel.app) | [Downloads](https://meapps.vercel.app/downloads/) · Launcher `v1.15.1` | `Active` |
+| **meInter** *(Visual Builder & Code-First UI Editor)* | [`/meinter/`](https://meapps.vercel.app/meinter/) *(syncing `web-v2.4.1`)* | [Windows Setup (`v2.4.1`)](https://github.com/methastrategy/meInter/releases/tag/v2.4.1) · [`methastrategy/meInter`](https://github.com/methastrategy/meInter) | `Stable` |
+| **meDocs** *(Sarabun & Thai Office Docs)* | [`/medocs/`](https://meapps.vercel.app/medocs/) | [`methastrategy/meDocs`](https://github.com/methastrategy/meDocs) | `Stable` |
+| **mePDF Studio** *(Merge, Split, Compress, OCR)* | [`/mepdf/`](https://meapps.vercel.app/mepdf/) | [`methastrategy/mePdf`](https://github.com/methastrategy/mePdf) | `Preview` |
+| **mePhoto Studio** *(Document Deskew & Filters)* | [`/mephoto/`](https://meapps.vercel.app/mephoto/) | [`methastrategy/mePhoto`](https://github.com/methastrategy/mePhoto) | `Preview` |
+| **meDrop** *(Radial File Converter HUD)* | [`/medrop/`](https://meapps.vercel.app/medrop/) | [`methastrategy/meDrop`](https://github.com/methastrategy/meDrop) | `Preview` |
+| **meSheet** *(Spreadsheets & `=BAHTTEXT`)* | [`/mesheet/`](https://meapps.vercel.app/mesheet/) | [`methastrategy/meSheet`](https://github.com/methastrategy/meSheet) | `Preview` |
+| **meDeck** *(Thai Typography Slides)* | [`/medeck/`](https://meapps.vercel.app/medeck/) | [`methastrategy/meDeck`](https://github.com/methastrategy/meDeck) | `Preview` |
+| **meIDE** *(Local AI Code Workbench)* | [`/meide/`](https://meapps.vercel.app/meide/) | [`methastrategy/meIde`](https://github.com/methastrategy/meIde) | `In Development` |
+
+> [!NOTE]
+> **Windows Downloads (คำแนะนำสำหรับผู้ใช้ Windows):** ไปที่ [หน้า Downloads](https://meapps.vercel.app/downloads/) เพื่อดาวน์โหลดตัวติดตั้งเดสก์ท็อปที่เผยแพร่จริง หากตัวติดตั้งยังไม่ได้ EV code-sign ให้ตรวจสอบค่า SHA-256 และกด **More info → Run anyway** ใน Windows SmartScreen.
 
 ---
 
-## 🌟 The meApps Ecosystem
-
-**meApps** is a private-by-design desktop & web software suite that eliminates cloud dependency. All operations—from heavy multi-gigabyte PDF restructuring to sub-pixel document deskewing and OCR text layer injection—execute **100% inside your local CPU/GPU sandbox**. No servers, no subscriptions, no tracking, and zero byte leakage.
+## Architecture
 
 ```mermaid
-flowchart TD
-    subgraph UI_Tokens["Design Architecture"]
-        Tokens["@mecraft/ui-tokens\n(OLED Dark Theme, Thai-Latin Typography, CSS Tokens)"]
-    end
+flowchart LR
+  subgraph Shared["Shared Packages"]
+    Tokens["@mecraft/ui-tokens"]
+    Bridge["@mecraft/core-bridge"]
+    Photo["@mecraft/photo-core"]
+  end
 
-    subgraph Core_Engines["High-Performance Core Packages"]
-        Bridge["@mecraft/core-bridge\n(Universal IPC, Catalog, ClipBus, History)"]
-        PhotoCore["@mecraft/photo-core\n(4-Point Homography, Otsu Binarizer, Filter Pipeline)"]
-    end
+  subgraph Portal["meApps Portal & Launcher"]
+    Catalog["catalog/ (registry + lockfile)"]
+    Hub["meapps.vercel.app + Windows Launcher"]
+  end
 
-    subgraph App_Suite["meApps Application Suite"]
-        Launcher["🚀 meApps Launcher Hub\n(Desktop Window Manager & Web Portal)"]
-        PDF["📄 mePDF Studio\n(Lossless Compression, AES-256, OCR, Merge/Split)"]
-        Photo["🪄 mePhoto Studio\n(CamScanner-Grade Magic Color, Non-Destructive Deskew)"]
-        Drop["🍩 meDrop Radial Converter\n(Zero-Window Radial Drag & Drop File Converter HUD)"]
-        Doc["📝 meDocs Studio\n(Distraction-Free Typewriter, KaTeX & Mermaid Studio)"]
-        Vector["📐 meVector (Roadmap)\n(Bézier SVG/PDF Graphic Workbench)"]
-    end
+  subgraph Studios["Standalone Repositories"]
+    Stable["Stable: meInter, meDocs"]
+    Preview["Preview: mePDF, mePhoto, meDrop, meSheet, meDeck"]
+    Dev["In Dev: meIDE & Media/CAD Suites"]
+  end
 
-    Tokens --> Launcher
-    Tokens --> PDF
-    Tokens --> Photo
-    Tokens --> Drop
-    Tokens --> Doc
-
-    Bridge --> Launcher
-    Bridge --> PDF
-    Bridge --> Photo
-    Bridge --> Drop
-    Bridge --> Doc
-
-    PhotoCore --> Photo
-    PhotoCore --> PDF
-    PhotoCore --> Drop
+  Shared --> Portal
+  Catalog --> Hub
+  Studios -->|"Pinned web-v* artifacts"| Catalog
 ```
 
 ---
 
-## ⚖️ Engineering Invariants & Non-Negotiables (กฎเหล็กที่ไม่สามารถประนีประนอมได้)
+## Application Suite
 
-1. **🛡️ 100% In-Browser & Local Sandbox Invariant:**
-   All document processing (PDF parsing, OCR, image deskew, and encryption) MUST execute on the local client device. Never transmit document bytes or images to remote servers.
-2. **🪶 Memory Ceiling & LRU Cache Invariant:**
-   DOM and JS heap memory must remain below 180MB when working on 100-page documents. The LRU thumbnail cache evicts pages at 120 items to eliminate iOS Safari canvas memory crashes.
-3. **🇹🇭 Thai-Latin Mixed-Script Typography Invariant:**
-   Latin typefaces MUST precede Thai fonts (`'Plus Jakarta Sans', 'Inter', 'IBM Plex Sans Thai'`). Thai text requires `letter-spacing: 0` and `line-height >= 1.70` to prevent diacritic clipping.
-4. **⚡ 120fps Compositor-Only Motion Invariant:**
-   All animations must bind to `transform` and `opacity` only. Never animate layout-triggering properties (`width`, `height`, `top`, `left`, `margin`).
-5. **👆 Decoupled 44px Hit-Target Invariant:**
-   Touch interactive targets on mobile and tablets must provide a minimum bounding hit-box of $\ge 44 \times 44\text{ px}$.
-6. **📦 Zero-Defect Monorepo Quality Gate:**
-   Run the tests and typecheck in the repository that owns the change. The portal CI also verifies the pinned web artifacts.
+Applications are grouped by actual release readiness from [`catalog/registry.json`](catalog/registry.json) so you know immediately what is ready for daily work.
 
-## 🗂️ GitHub Repository Topology (Portal, Launcher and standalone studios)
+### Stable / Active
 
-| Local folder | Responsibility | Dedicated GitHub Repo | Sync Mode |
-|:---|:---|:---|:---|
-| `meApps/` | Portal, catalog, shared packages | [`methastrategy/meApps`](https://github.com/methastrategy/meApps) | Production web host |
-| [launcher/](launcher/) | Windows Launcher and the portal shell | This repository | Build and release source |
-| `meDocs/` | App source and builds | [`methastrategy/meDocs`](https://github.com/methastrategy/meDocs) | Standalone repository |
-| `meIde/` | App source and builds | [`methastrategy/meIde`](https://github.com/methastrategy/meIde) | Standalone repository |
-| `mePdf/` | App source and builds | [`methastrategy/mePdf`](https://github.com/methastrategy/mePdf) | Standalone repository |
-| `mePhoto/` | App source and builds | [`methastrategy/mePhoto`](https://github.com/methastrategy/mePhoto) | Standalone repository |
-| `meDrop/` | App source and builds | [`methastrategy/meDrop`](https://github.com/methastrategy/meDrop) | Standalone repository |
-| `meSheet/` | App source and builds | [`methastrategy/meSheet`](https://github.com/methastrategy/meSheet) | Standalone repository |
-| `meDeck/` | App source and builds | [`methastrategy/meDeck`](https://github.com/methastrategy/meDeck) | Standalone repository |
-| `meVector/` | App source and builds | [`methastrategy/meVector`](https://github.com/methastrategy/meVector) | Standalone repository |
-| `me3D/` | App source and builds | [`methastrategy/me3D`](https://github.com/methastrategy/me3D) | Standalone repository |
-| `meAudio/` | App source and builds | [`methastrategy/meAudio`](https://github.com/methastrategy/meAudio) | Standalone repository |
-| `meFilm/` | App source and builds | [`methastrategy/meFilm`](https://github.com/methastrategy/meFilm) | Standalone repository |
-| `meLight/` | App source and builds | [`methastrategy/meLight`](https://github.com/methastrategy/meLight) | Standalone repository |
-| `meAnima/` | App source and builds | [`methastrategy/meAnima`](https://github.com/methastrategy/meAnima) | Standalone repository |
-| `meInter/` | App source and builds | [`methastrategy/meInter`](https://github.com/methastrategy/meInter) | Standalone repository |
+| Icon | Application | Version | Stack | Description |
+| :---: | :--- | :---: | :--- | :--- |
+| <img src="public/branding/mecraft-suite.png" width="32" alt="meApps" /> | **meApps Hub** | `1.15.1` | Tauri v2, Rust, Vite, TS | Central portal, catalog, window manager, and release launcher |
+| <img src="public/branding/meinter.png" width="32" alt="meInter" /> | **[meInter](https://github.com/methastrategy/meInter)** | `2.4.1` | Pure TS AST, CodeMirror 6, Tailwind v4, Tauri v2 | Hybrid visual builder & code-first UI editor patching real HTML/TSX/CSS with device frames, Motion Studio, Live Audit HUD, and `@meinter/mcp` |
+| <img src="public/branding/medoc.png" width="32" alt="meDocs" /> | **[meDocs](https://github.com/methastrategy/meDocs)** | `1.0.5` | marked, KaTeX, Mermaid, pdf-lib | Distraction-free document & Thai office studio with Sarabun templates and PDF/DOCX export |
 
----
+### Public Preview
 
-## 📦 Application Suite & Thai Mythology Guardian Guardians (18 Studios)
+| Icon | Application | Version | Repository | Description |
+| :---: | :--- | :---: | :--- | :--- |
+| <img src="public/branding/mepdf.png" width="32" alt="mePDF" /> | **mePDF Studio** | `1.0.4` | [`methastrategy/mePdf`](https://github.com/methastrategy/mePdf) | Client-side PDF merge, split, compression, AES-256 encryption, and OCR |
+| <img src="public/branding/mephoto.png" width="32" alt="mePhoto" /> | **mePhoto Studio** | `1.0.4` | [`methastrategy/mePhoto`](https://github.com/methastrategy/mePhoto) | 4-point homography document deskew, Otsu binarization, and Magic Color filters |
+| <img src="public/branding/medrop.png" width="32" alt="meDrop" /> | **meDrop Radial HUD** | `1.0.0` | [`methastrategy/meDrop`](https://github.com/methastrategy/meDrop) | Zero-window radial drag-and-drop file converter HUD |
+| <img src="public/branding/mesheet.png" width="32" alt="meSheet" /> | **meSheet Studio** | `1.0.0` | [`methastrategy/meSheet`](https://github.com/methastrategy/meSheet) | Client-side spreadsheet grid with formulas and `=BAHTTEXT` |
+| <img src="public/branding/medeck.png" width="32" alt="meDeck" /> | **meDeck Studio** | `1.0.0` | [`methastrategy/meDeck`](https://github.com/methastrategy/meDeck) | Thai typography presentation and slide deck studio |
+| <img src="public/branding/mevector.png" width="32" alt="meVector" /> | **meVector Studio** | `1.0.0` | [`methastrategy/meVector`](https://github.com/methastrategy/meVector) | Vector illustration workbench (early web preview) |
+| <img src="public/branding/me3d.png" width="32" alt="me3D" /> | **me3D Studio** | `1.0.0` | [`methastrategy/me3D`](https://github.com/methastrategy/me3D) | Spatial 3D mesh and PBR lighting preview |
+| <img src="public/branding/mefilm.png" width="32" alt="meFilm" /> | **meFilm Studio** | `1.0.0` | [`methastrategy/meFilm`](https://github.com/methastrategy/meFilm) | Timeline video studio preview |
+| <img src="public/branding/melight.png" width="32" alt="meLight" /> | **meLight Studio** | `1.0.0` | [`methastrategy/meLight`](https://github.com/methastrategy/meLight) | Photo grading and LUT studio preview |
+| <img src="public/branding/meanima.png" width="32" alt="meAnima" /> | **meAnima Studio** | `1.0.0` | *(standalone)* | Motion design and keyframe animation studio *(redirected from `/memotion`)* |
+| <img src="public/branding/meaudio.png" width="32" alt="meAudio" /> | **meAudio Studio** | `1.0.0` | [`methastrategy/meAudio`](https://github.com/methastrategy/meAudio) | Browser audio waveform & editing preview |
 
-| Emblem | Application | Guardian Deity & Lore | Description | Technology Stack | Status |
-|:---:|:---|:---|:---|:---|:---:|
-| <img src="public/branding/mecraft-suite.png" width="36" /> | **🚀 meApps Hub** | **ทศกัณฐ์ (Thotsakan)**<br>Demon King with 10 Heads & 20 Arms | Central Command Hub, window manager, and single-click offline orchestration. | Tauri v2, Rust, Vite, TypeScript | **Stable** (`v1.0.0`) |
-| <img src="public/branding/mepdf.png" width="36" /> | **📄 mePDF Studio** | **ท้าวเวสสุวรรณ (Thao Vessuwan)**<br>Guardian of Treasures & Diamond Mace | Complete client-side PDF engineering: Merge, Split, Lossless/Scanned Compression, AES-256, OCR. | PDF.js, pdf-lib, Web Workers | **Stable** (`v1.0.0`) |
-| <img src="public/branding/mephoto.png" width="36" /> | **🪄 mePhoto Studio** | **พญานาค (Phraya Naga)**<br>Emerald Serpent with Radiant Gem | CamScanner-grade document lab: 4-point homography deskew, Otsu binarization, Magic Color. | Canvas API, `@mecraft/photo-core` | **Stable** (`v1.0.0`) |
-| <img src="public/branding/medrop.png" width="36" /> | **🍩 meDrop Radial HUD** | **ม้านิลมังกร (Ma Nil Mangkon)**<br>Swift Dragon-Horse & Radial Wheel | Zero-Window Radial Drag & Drop File Converter HUD. Instant local RAM conversion on Ctrl+Drag. | Tauri v2, Rust Hook, SVG Donut | **Stable** (`v1.0.0`) |
-| <img src="public/branding/medoc.png" width="36" /> | **📝 meDocs Studio** | **พระสุนทรีวาณี (Sunthari Vani)**<br>Goddess of Eloquence & Crystal Lotus | Distraction-free typewriter, live KaTeX LaTeX formula rendering, inline Mermaid diagrams, clean PDF/DOCX export. | marked, KaTeX, Mermaid, pdf-lib | **Stable** (`v1.0.4`) |
-| <img src="public/branding/mevector.png" width="36" /> | **📐 meVector Studio** | **พญาครุฑ (Phraya Garuda)**<br>King of Birds with Feather Splines | Precision Bézier vector illustration, sub-pixel node editor, Boolean geometry, SVG/PDF. | Vector Canvas, `@mecraft/studio-shell` | **Ready** (`v1.0.0`) |
-| <img src="public/branding/me3d.png" width="36" /> | **🧊 me3D Studio** | **พระวิศวกรรม (Vishvakarman)**<br>Celestial Architect & Builder of Worlds | Spatial polyhedral mesh modeling, real-time physically-based rendering (PBR), HDRI lighting. | Three.js / WebGPU PBR | **Ready** (`v1.0.0`) |
-| <img src="public/branding/mefilm.png" width="36" /> | **🎬 meFilm Studio** | **นางกินรี (Kinnari Maiden)**<br>Celestial Creature with Golden Wings | Non-linear video timeline, multi-track sequencing, WebCodecs hardware decode, zero-transcode preview. | WebCodecs, WebGL, Canvas | **Ready** (`v1.0.0`) |
-| <img src="public/branding/melight.png" width="36" /> | **✨ meLight Studio** | **นางสุพรรณมัจฉา (Suphannamatcha)**<br>Golden Mermaid with Iridescent Scales | High-bit-depth non-destructive RAW photo grading, 3D LUT grading, HSL curves, parametric exposure. | WebGPU / WebAssembly | **Ready** (`v1.0.0`) |
-| <img src="public/branding/meanima.png" width="36" /> | **⚡ meAnima Studio** | **หนุมาน (Hanuman)**<br>White Monkey God of Agile Motion | 120fps motion design, keyframe easing curves, particle kinetic bursts, Lottie & WebM hardware export. | WebGPU, Compositor Engine | **Ready** (`v1.0.0`) |
-| <img src="public/branding/meinter.png" width="36" /> | **📐 meInter Studio** | **ช้างเอราวัณ (Erawan Elephant)**<br>3-Headed Divine Architect Elephant | UI/UX prototyping, design systems, typographic baseline grids, master layout artboards. | Rust + wgpu / Taffy WASM | **Active** (`v1.0.0`) |
-| <img src="public/branding/meaudio.png" width="36" /> | **🎵 meAudio Studio** | **พระพิราพ (Phra Phirap)**<br>Master Deity of Dramatic Arts & Sound | 32-bit float audio DAW, waveform inspector, spectral de-noise, multi-track podcast mixing. | Web Audio API, AudioWorklets | **Ready** (`v1.0.0`) |
-| <img src="public/branding/medeck.png" width="36" /> | **📊 meDeck Studio** | **พระพิฆเนศ (Ganesha)**<br>Lord of Intellect, Wisdom & High-Impact Arts | High-impact interactive presentation and keynote slide studio with PDF/WebDeck export. | Canvas 2D, Slide Layout Engine | **Ready** (`v1.0.0`) |
-| <img src="public/branding/mesheet.png" width="36" /> | **📈 meSheet Studio** | **พระแม่โพสพ (Phra Mae Phosop)**<br>Goddess of Abundance & Financial Balance | Reactive financial modeling & high-volume client-side spreadsheet grid with 400+ formulas. | WASM Calc Engine, High-Density Grid | **Ready** (`v1.0.0`) |
-| <img src="public/branding/mecad.png" width="36" /> | **📐 meCAD Studio** | **พระพรหม (Phra Phrom)**<br>Four-Faced Divine Creator & Universal Blueprint | 2D engineering CAD drafting, clean-room DXF parsing, snap grid, millimeter precision plotter. | 2D Geometry Engine, WebGL | **Active** (`v1.0.0`) |
-| <img src="public/branding/metexture.png" width="36" /> | **🎨 meTexture Studio** | **พาลี (Vali)**<br>Emerald Simian Sovereign with Immeasurable Force | Direct 3D mesh surface painter, texture projection, and real-time UV unwrapping workbench. | WebGL 2.0 / WebGPU Canvas | **Active** (`v1.0.0`) |
-| <img src="public/branding/mematerial.png" width="36" /> | **💎 meMaterial Studio** | **สุครีพ (Sugriva)**<br>Solar Simian King of Radiant Light & Refraction | Procedural node-based PBR material synthesis, BRDF microfacet visual shader graph builder. | WebGPU Shader Graph | **Active** (`v1.0.0`) |
-| <img src="public/branding/meani.png" width="36" /> | **🏃 meAni Studio** | **องคต (Angada)**<br>Peerless Messenger of Velocity & Sovereign Leap | 2D skeletal animation, inverse kinematics (IK) rigging, timeline curve graph, and sprite sheets. | 2D Rigging Engine, Canvas | **Active** (`v1.0.0`) |
-| <img src="public/branding/merea.png" width="36" /> | **⚡ meREA Studio** | **มัยราพณ์ (Maiyarap)**<br>Lord of the Underworld & Occult Decryption | Deep binary reverse engineering, disassembled control-flow graph (CFG), and clean-room synthesis. | REA Byte Engine, Graphviz Web | **Active** (`v1.0.0`) |
+### In Development (Early / Subject to Change)
+
+> [!IMPORTANT]
+> Tools in this section are actively evolving. APIs, file formats, and UI layouts may change significantly before reaching `Stable`.
+
+- **meIDE (`1.3.0` local / [`/meide/`](https://meapps.vercel.app/meide/) preview)** — Local AI code editor & terminal workbench ([`methastrategy/meIde`](https://github.com/methastrategy/meIde)). Currently under active development; expect breaking UI and workflow updates.
+- **Additional In-Dev Studios in Catalog:** `meCAD`, `meTexture`, `meMaterial`, `meAni`, and `meREA`.
 
 ---
 
-## 🥊 Competitive Advantage: Why meApps?
+## Engineering Principles
 
-| Capability | Adobe Acrobat Pro | CamScanner | Smallpdf / iLovePDF | **meApps Suite** |
-|:---|:---:|:---:|:---:|:---:|
-| **Data Privacy** | ⚠️ Cloud Upload | ⚠️ Server Processed | ⚠️ Uploads to Remote Cloud | 🛡️ **100% Local / Zero Upload** |
-| **Cost Model** | \$19.99–\$29.99/mo | \$5.99–\$9.99/mo | \$12/mo | 💎 **100% Free & Open Source (MIT)** |
-| **Daily File Limits** | Unlimited (Paid) | Daily Cap (Free) | 2–3 tasks/day (Free) | ♾️ **Unlimited (Local CPU Bound)** |
-| **Offline Execution** | Requires Sync | Mobile Cloud | Requires Internet | ⚡ **Full Offline (Desktop & PWA)** |
-| **Smart Compression** | Basic | N/A | Server-Side | 🚀 **Dual-Engine (Lossless + Scanned)** |
-| **Cross-Tool ClipBus** | Proprietary Cloud | Proprietary Cloud | None | ⚡ **Universal Instant In-Memory Bus** |
-| **Native RAM Footprint**| ~800MB–1.5GB | Mobile Only | Browser Tab | 🪶 **~30MB Desktop (Tauri v2 / Rust)** |
+1. **Local-First Sandbox:** Document, image, and source-code processing execute strictly on the user's device. Zero background cloud uploads.
+2. **Memory Discipline:** Heavy document workflows target bounded DOM/heap usage with LRU thumbnail eviction for large multi-page PDFs.
+3. **Thai–Latin Typography:** Latin fonts precede Thai (`'Plus Jakarta Sans', 'Inter', 'IBM Plex Sans Thai'`), with `letter-spacing: 0` and generous line-height on Thai text to avoid diacritic clipping.
+4. **Compositor-First Motion:** Prefer `transform` and `opacity` transitions with `prefers-reduced-motion` support.
+5. **Accessible Touch Targets:** Interactive mobile controls maintain `>= 44 × 44 px` hit areas.
+6. **Verified Artifact Assembly:** `catalog/web-artifacts.lock.json` pins exact GitHub release tags, commits, byte sizes, and SHA-256 digests verified during `build:web`.
 
 ---
 
-## Building the portal
+## Repository Topology
 
-Run these commands from the portal repository root:
+| Folder / App | Responsibility | Repository |
+| :--- | :--- | :--- |
+| `meApps/` (`launcher/`, `catalog/`, `packages/`) | Web portal, catalog, shared packages, Windows Launcher | [`methastrategy/meApps`](https://github.com/methastrategy/meApps) |
+| `meInter/` | Visual builder & code-first UI editor | [`methastrategy/meInter`](https://github.com/methastrategy/meInter) |
+| `meDocs/` | Thai office & Markdown/PDF document studio | [`methastrategy/meDocs`](https://github.com/methastrategy/meDocs) |
+| `mePdf/` | Local PDF engineering studio | [`methastrategy/mePdf`](https://github.com/methastrategy/mePdf) |
+| `mePhoto/` | Document scanning & enhancement studio | [`methastrategy/mePhoto`](https://github.com/methastrategy/mePhoto) |
+| `meDrop/` | Radial drag-and-drop converter HUD | [`methastrategy/meDrop`](https://github.com/methastrategy/meDrop) |
+| `meSheet/` | Client-side spreadsheet studio | [`methastrategy/meSheet`](https://github.com/methastrategy/meSheet) |
+| `meDeck/` | Presentation & slide studio | [`methastrategy/meDeck`](https://github.com/methastrategy/meDeck) |
+| `meIde/` | AI code workbench *(in development)* | [`methastrategy/meIde`](https://github.com/methastrategy/meIde) |
+| `meVector/`, `me3D/`, `meAudio/`, `meFilm/`, `meLight/` | Creative preview studios | [`meVector`](https://github.com/methastrategy/meVector) · [`me3D`](https://github.com/methastrategy/me3D) · [`meAudio`](https://github.com/methastrategy/meAudio) · [`meFilm`](https://github.com/methastrategy/meFilm) · [`meLight`](https://github.com/methastrategy/meLight) |
 
-~~~sh
+---
+
+## Building the Portal
+
+```sh
 npm ci
 npm test
 npm run typecheck
 npm run check:docs
 npm run build:web
-~~~
+```
 
-The portal build assembles the pinned Launcher and Studio web releases in dist/. For local development, use launcher/ for the Launcher or follow the standalone Studio README. See [the release guide](docs/standalone-release.md) for updating the artifact lock and validating a preview.
+`npm run build:web` validates `catalog/registry.json`, downloads and verifies pinned release archives from `catalog/web-artifacts.lock.json` against their SHA-256 digests, and assembles the production site into `dist/`. See [docs/standalone-release.md](docs/standalone-release.md) for artifact updates.
 
-## 📄 License
+---
 
-meApps Suite is open-source software licensed under the **[MIT License](LICENSE)**.
+## Documentation
+
+- [Architecture Blueprint](docs/meApps-architecture.md) — Portal structure, release model, and studio register
+- [Design System](docs/DESIGN_SYSTEM.md) — Darkroom tokens and Thai–Latin typography rules
+- [Standalone Release Guide](docs/standalone-release.md) — Updating `web-artifacts.lock.json` and preview checks
+- [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Security Policy](SECURITY.md) · [Privacy Policy](https://meapps.vercel.app/privacy/)
+
+---
+
+## License
+
+Licensed under the **[MIT License](LICENSE)** — Copyright (c) 2026 Metha / methastrategy.

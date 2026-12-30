@@ -803,62 +803,72 @@
         "th": "เวกเตอร์และ CAD"
       },
       "tagline": {
-        "en": "UI/UX Prototyping, Auto-Layout & Design Systems Studio",
-        "th": "สตูดิโอออกแบบ UI/UX Prototyping, Auto-Layout และระบบ Design Systems"
+        "en": "Hybrid Visual Builder & Code-First UI Editor",
+        "th": "ตัวแก้ไข UI แบบพรีวิวสดที่เขียนแพตช์ลงไฟล์โค้ดจริงในเครื่อง 100%"
       },
       "description": {
-        "en": "High-performance Rust + wgpu infinite canvas for UI/UX prototyping, Taffy Flexbox Auto-Layout, live Design Tokens, native Thai-Latin typography, and SVG/PNG/HTML+CSS/Tailwind export.",
-        "th": "แคนวาสไร้ขีดจำกัดความเร็วสูงด้วย Rust + wgpu สำหรับออกแบบ UI/UX, Auto-Layout, Design Tokens แบบเรียลไทม์, รองรับภาษาไทย-อังกฤษสมบูรณ์ และส่งออก SVG/PNG/HTML+CSS/Tailwind"
+        "en": "Code-first visual UI builder patching real HTML, TSX, JSX, and Tailwind source files via UTF-16 AST ranges, lazy CodeMirror 6, Desktop/iPad/iPhone device frames, Motion Studio, Live Audit HUD, and local stdio MCP server.",
+        "th": "สตูดิโอออกแบบ UI แบบ Code-First แก้ไขไฟล์ HTML, TSX, JSX และ Tailwind จริงผ่าน AST patcher พร้อม CodeMirror 6, กรอบอุปกรณ์ Desktop/iPad/iPhone, Motion Studio, Live Audit HUD และ MCP server ในเครื่อง"
       },
       "status": "active",
-      "version": "1.0.0",
+      "version": "2.4.1",
       "icon": "design",
       "image": "/branding/meinter-wide.webp",
-      "accentColor": "#d6aa62",
-      "glowColor": "rgba(214,170,98,0.3)",
+      "accentColor": "#a3e635",
+      "glowColor": "rgba(163,230,53,0.3)",
       "keywords": [
         "meinter",
         "ui",
         "ux",
-        "prototype",
-        "figma",
-        "design-system",
-        "tokens",
-        "auto-layout",
+        "visual-builder",
+        "code-first",
         "tailwind",
-        "svg"
+        "react",
+        "mcp",
+        "motion",
+        "design-systems"
       ],
       "specs": {
         "en": [
-          "Rust + wgpu 2D SDF Infinite Canvas (WebGPU & WebGL2)",
-          "Taffy Flexbox Auto-Layout Engine with Live Tokens",
-          "Hybrid Thai-Latin Typography (IBM Plex Sans Thai + Plus Jakarta Sans)",
-          "Local .meinter Storage via Tauri FS & File System Access API",
-          "One-Click SVG, PNG, HTML+CSS & Tailwind Export"
+          "Pure-TypeScript UTF-16 AST & CSS @theme/@keyframes Patcher (Zero Drift)",
+          "Recent-First Home Hub, 10 Starter Templates & 27 Insertable Sections",
+          "Darkroom Desktop / iPad / iPhone Device Frames & Live Preview Showroom",
+          "Compositor-First Motion Studio (0 kB JS), Live Audit HUD & Style Shuffle",
+          "Local Daemon, File System Access, 3-Mode Export ZIP & stdio MCP Server"
         ],
         "th": [
-          "แคนวาสไร้ขีดจำกัด Rust + wgpu 2D SDF (รองรับ WebGPU และ WebGL2)",
-          "ระบบจัดวาง Taffy Flexbox Auto-Layout พร้อม Design Tokens แบบเรียลไทม์",
-          "ระบบตัวอักษรไทย-อังกฤษสมบูรณ์ (IBM Plex Sans Thai + Plus Jakarta Sans)",
-          "บันทึกและเปิดไฟล์ .meinter ในเครื่องผ่าน Tauri FS และ Web File System API",
-          "ส่งออกโค้ดและไฟล์ภาพได้ทันที: SVG, PNG, HTML+CSS และ Tailwind"
+          "AST & CSS Patcher ภาษา TypeScript แท้ ไม่ทิ้ง marker ในไฟล์โค้ดจริง",
+          "หน้า Home Hub แบบ Recent-First, เทมเพลตเริ่มต้น 10 แบบ และบล็อกสำเร็จรูป 27 แบบ",
+          "กรอบอุปกรณ์ Desktop / iPad / iPhone พร้อม Live Preview Showroom",
+          "Motion Studio (0 kB JS), Live Audit HUD (WCAG oklch) และ Style Shuffle",
+          "รองรับ Local Daemon, File System Access, Export ZIP 3 โหมด และ MCP Server"
         ]
       },
       "supportedFormats": [
-        ".meinter",
-        "SVG",
-        "PNG",
         "HTML",
+        "TSX",
+        "JSX",
         "CSS",
-        "Tailwind"
+        "Tailwind",
+        "ZIP"
       ],
       "channels": [
         {
           "platform": "web",
           "type": "web-app",
           "stability": "stable",
-          "version": "1.0.0",
+          "version": "2.4.1",
           "url": "https://meapps.vercel.app/meinter/"
+        },
+        {
+          "platform": "windows",
+          "type": "windows-exe",
+          "stability": "stable",
+          "version": "2.4.1",
+          "arch": "x64",
+          "url": "https://github.com/methastrategy/meInter/releases/download/v2.4.1/meInter_2.4.1_x64-setup.exe",
+          "sizeBytes": 2920268,
+          "sha256": "25c13088f8a2f7f4f4e2c501e8e8f5bea42b6b69a766fa7821a3f687cd8bdf4f"
         }
       ]
     },
