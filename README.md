@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/branding/github-social-preview.png" alt="meApps — Local-First Creative, Document & Developer Suite" width="100%" />
+  <img src="assets/branding/github-social-preview.jpg" alt="meApps — Local-First Creative, Document &amp; Developer Suite" width="100%" />
 </p>
 
 <div align="center">
