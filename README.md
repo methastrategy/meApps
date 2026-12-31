@@ -42,7 +42,7 @@ This repository hosts the web portal (`meapps.vercel.app`), the central app cata
 | App | Web App | Desktop / Source | Status |
 | :--- | :--- | :--- | :--- |
 | **meApps Portal & Launcher** | [meapps.vercel.app](https://meapps.vercel.app) | [Downloads](https://meapps.vercel.app/downloads/) · Launcher `v1.15.1` | `Active` |
-| **meInter** *(Visual Builder & Code-First UI Editor)* | [`/meinter/`](https://meapps.vercel.app/meinter/) *(syncing `web-v2.4.1`)* | [Windows Setup (`v2.4.1`)](https://github.com/methastrategy/meInter/releases/tag/v2.4.1) · [`methastrategy/meInter`](https://github.com/methastrategy/meInter) | `Stable` |
+| **meInter** *(Visual Builder & Code-First UI Editor)* | [`/meinter/`](https://meapps.vercel.app/meinter/) | [Windows Setup (`v2.4.1`)](https://github.com/methastrategy/meInter/releases/tag/v2.4.1) · [`methastrategy/meInter`](https://github.com/methastrategy/meInter) | `Stable` |
 | **meDocs** *(Sarabun & Thai Office Docs)* | [`/medocs/`](https://meapps.vercel.app/medocs/) | [`methastrategy/meDocs`](https://github.com/methastrategy/meDocs) | `Stable` |
 | **mePDF Studio** *(Merge, Split, Compress, OCR)* | [`/mepdf/`](https://meapps.vercel.app/mepdf/) | [`methastrategy/mePdf`](https://github.com/methastrategy/mePdf) | `Preview` |
 | **mePhoto Studio** *(Document Deskew & Filters)* | [`/mephoto/`](https://meapps.vercel.app/mephoto/) | [`methastrategy/mePhoto`](https://github.com/methastrategy/mePhoto) | `Preview` |
